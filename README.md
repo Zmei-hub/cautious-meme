@@ -1,0 +1,2 @@
+# cautious-meme
+./gradlew assembleProductionVanillaOpenSourceDebug
